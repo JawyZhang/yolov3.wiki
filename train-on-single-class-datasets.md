@@ -1,0 +1,1 @@
+changed file:yolo3-tiny.cfg (filterts above [yolo];classes)
